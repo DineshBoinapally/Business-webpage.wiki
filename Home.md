@@ -1,5 +1,5 @@
 The main aim of the project is to develop the E-commerce business website
-<!DOCTYPE html>
+
 <html>
 <body background="img\Dinesh.jpg">
 <h1 align="center">Advanced Web Technologies</h1>
